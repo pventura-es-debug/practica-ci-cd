@@ -1,0 +1,22 @@
+name: CI-CD Azure
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+    - name: Descargar código
+      uses: actions/checkout@v4
+
+    - name: Verificar ejecución
+      run: echo "Pipeline ejecutado correctamente"
+
+    - name: Simular despliegue
+      run: echo "Desplegando en entorno staging"
